@@ -17,4 +17,5 @@ def extract_text(bucket, key):
 
     return "\n".join(lines)
 
-print(extract_text("luke-cv-parser-uploads-2026", "cv.pdf"))
+if __name__ == "__main__":
+    print(extract_text("luke-cv-parser-uploads-2026", "cv.pdf"))
